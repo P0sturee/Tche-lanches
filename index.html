@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tche Lanches - Hambúrgueres artesanais, porções e bebidas em Pinhais-PR. Peça agora pelo WhatsApp!" />
+  <title>Tche Lanches | Pinhais - PR</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-icon">🍔</span>
+        <span class="logo-text">Tche<span class="logo-accent">Lanches</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#cardapio" class="nav-link">Cardápio</a>
+        <a href="#diferenciais" class="nav-link">Diferenciais</a>
+        <a href="#avaliacoes" class="nav-link">Avaliações</a>
+        <a href="#contato" class="nav-link">Contato</a>
+        <a href="https://wa.me/5541999308521?text=Oi!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20😄" target="_blank" class="nav-cta">Pedir Agora</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="hero">
+    <!-- Textura de fundo -->
+    <div class="hero-bg-pattern"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge animate-fade-up delay-1">
+        <i class="fa-solid fa-fire"></i> Pinhais - PR
+      </div>
+      <h1 class="hero-title animate-fade-up delay-2">
+        Lanches de respeito,<br />
+        <span class="hero-highlight">do jeito que você gosta</span>
+        <span class="hero-emoji">🍔</span>
+      </h1>
+      <p class="hero-sub animate-fade-up delay-3">
+        Variedade, sabor e pedidos rápidos <strong>direto no WhatsApp</strong>
+      </p>
+      <div class="hero-actions animate-fade-up delay-4">
+        <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20fazer%20um%20pedido%20😄" target="_blank" class="btn btn-primary">
+          <i class="fa-brands fa-whatsapp"></i> Pedir agora
+        </a>
+        <a href="#cardapio" class="btn btn-outline">
+          Ver cardápio <i class="fa-solid fa-arrow-down"></i>
+        </a>
+      </div>
+      <div class="hero-stats animate-fade-up delay-5">
+        <div class="stat">
+          <span class="stat-num">⭐ 3.9</span>
+          <span class="stat-label">56 avaliações</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num">🕙 Até 23h</span>
+          <span class="stat-label">Todos os dias</span>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat">
+          <span class="stat-num">📲 WhatsApp</span>
+          <span class="stat-label">Pedido fácil</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Imagem do hero -->
+    <div class="hero-image-wrap animate-fade-left delay-3">
+      <div class="hero-img-glow"></div>
+      <img
+        src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=80"
+        alt="Hambúrguer artesanal Tche Lanches"
+        class="hero-img"
+        loading="eager"
+      />
+    </div>
+
+    <!-- Scroll indicador -->
+    <div class="hero-scroll">
+      <span>Rolar</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===================== DESTAQUES ===================== -->
+  <section class="destaques" id="destaques">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🔥 Mais pedidos</span>
+        <h2 class="section-title">Os queridinhos do <span class="accent">Tche</span></h2>
+        <p class="section-sub">Preparados com ingredientes frescos, do jeito que a galera ama</p>
+      </div>
+      <div class="destaques-grid">
+        <!-- Card destaque 1 -->
+        <article class="destaque-card" data-aos="fade-up">
+          <div class="destaque-img-wrap">
+            <img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=500&q=80" alt="X-Bacon Especial" loading="lazy" />
+            <span class="destaque-badge">🔥 Mais Pedido</span>
+          </div>
+          <div class="destaque-info">
+            <h3>X-Bacon Especial</h3>
+            <p>Blend artesanal, bacon crocante, queijo derretido e molho da casa</p>
+            <div class="destaque-footer">
+              <span class="price">R$ 28,00</span>
+              <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20X-Bacon%20Especial%20🍔" target="_blank" class="btn-wpp">
+                <i class="fa-brands fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card destaque 2 -->
+        <article class="destaque-card destaque-card--featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="destaque-img-wrap">
+            <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=500&q=80" alt="Tche Burger" loading="lazy" />
+            <span class="destaque-badge destaque-badge--red">⭐ Destaque</span>
+          </div>
+          <div class="destaque-info">
+            <h3>Tche Burger</h3>
+            <p>Nosso clássico! Duplo blend, salada completa e molho especial Tche</p>
+            <div class="destaque-footer">
+              <span class="price">R$ 35,00</span>
+              <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20Tche%20Burger%20🍔" target="_blank" class="btn-wpp">
+                <i class="fa-brands fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card destaque 3 -->
+        <article class="destaque-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="destaque-img-wrap">
+            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=500&q=80" alt="Porção de Batata Frita" loading="lazy" />
+            <span class="destaque-badge destaque-badge--yellow">🍟 Top</span>
+          </div>
+          <div class="destaque-info">
+            <h3>Porção Batata Frita</h3>
+            <p>Batatas sequinhas, bem temperadas, para compartilhar ou só pra você</p>
+            <div class="destaque-footer">
+              <span class="price">R$ 22,00</span>
+              <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20a%20Porção%20de%20Batata%20Frita%20🍟" target="_blank" class="btn-wpp">
+                <i class="fa-brands fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CARDÁPIO ===================== -->
+  <section class="cardapio" id="cardapio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📋 Cardápio completo</span>
+        <h2 class="section-title">Escolha o seu <span class="accent">favorito</span></h2>
+        <p class="section-sub">Tudo preparado na hora, com ingredientes frescos</p>
+      </div>
+
+      <!-- Abas de categoria -->
+      <div class="cardapio-tabs">
+        <button class="tab-btn active" data-tab="hamburguer">🍔 Hambúrgueres</button>
+        <button class="tab-btn" data-tab="porcoes">🍟 Porções</button>
+        <button class="tab-btn" data-tab="bebidas">🥤 Bebidas</button>
+      </div>
+
+      <!-- Hambúrgueres -->
+      <div class="tab-content active" id="tab-hamburguer">
+        <div class="menu-grid">
+
+          <article class="menu-card" data-aos="fade-up">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=400&q=80" alt="X-Salada" loading="lazy" />
+            </div>
+            <div class="menu-info">
+              <h3>X-Salada</h3>
+              <p>Pão, blend bovino, queijo, alface, tomate e maionese</p>
+              <div class="menu-footer">
+                <span class="price">R$ 20,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20X-Salada%20🍔" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&q=80" alt="X-Bacon" loading="lazy" />
+            </div>
+            <div class="menu-info">
+              <h3>X-Bacon</h3>
+              <p>Pão, blend, queijo, bacon crocante, alface e tomate</p>
+              <div class="menu-footer">
+                <span class="price">R$ 25,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20X-Bacon%20🍔" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=400&q=80" alt="X-Bacon Especial" loading="lazy" />
+              <span class="menu-tag">Popular</span>
+            </div>
+            <div class="menu-info">
+              <h3>X-Bacon Especial</h3>
+              <p>Blend artesanal, bacon duplo, queijo cheddar e molho da casa</p>
+              <div class="menu-footer">
+                <span class="price">R$ 28,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20X-Bacon%20Especial%20🍔" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1550317138-10000687a72b?w=400&q=80" alt="X-Frango" loading="lazy" />
+            </div>
+            <div class="menu-info">
+              <h3>X-Frango</h3>
+              <p>Peito de frango grelhado, queijo, alface, tomate e maionese</p>
+              <div class="menu-footer">
+                <span class="price">R$ 22,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20X-Frango%20🍔" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=400&q=80" alt="X-Tudo" loading="lazy" />
+              <span class="menu-tag menu-tag--red">Top</span>
+            </div>
+            <div class="menu-info">
+              <h3>X-Tudo</h3>
+              <p>Blend, ovo, bacon, presunto, queijo, salada e catupiry</p>
+              <div class="menu-footer">
+                <span class="price">R$ 32,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20X-Tudo%20🍔" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=400&q=80" alt="Tche Burger" loading="lazy" />
+              <span class="menu-tag menu-tag--gold">⭐ Especial</span>
+            </div>
+            <div class="menu-info">
+              <h3>Tche Burger</h3>
+              <p>Duplo blend, cheddar derretido, cebola caramelizada e molho especial</p>
+              <div class="menu-footer">
+                <span class="price">R$ 35,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20Tche%20Burger%20🍔" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Porções -->
+      <div class="tab-content" id="tab-porcoes">
+        <div class="menu-grid">
+
+          <article class="menu-card" data-aos="fade-up">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?w=400&q=80" alt="Batata Frita" loading="lazy" />
+              <span class="menu-tag">Popular</span>
+            </div>
+            <div class="menu-info">
+              <h3>Batata Frita</h3>
+              <p>Porção generosa de batatas crocantes temperadas na hora</p>
+              <div class="menu-footer">
+                <span class="price">R$ 22,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20a%20Porção%20Batata%20Frita%20🍟" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1548340748-6af353c13f60?w=400&q=80" alt="Frango Frito" loading="lazy" />
+            </div>
+            <div class="menu-info">
+              <h3>Frango Empanado</h3>
+              <p>Tiras de frango crocante com molho barbecue ou maionese temperada</p>
+              <div class="menu-footer">
+                <span class="price">R$ 28,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20a%20Porção%20Frango%20Empanado%20🍗" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?w=400&q=80" alt="Onion Rings" loading="lazy" />
+            </div>
+            <div class="menu-info">
+              <h3>Onion Rings</h3>
+              <p>Anéis de cebola empanados e fritos no ponto certo</p>
+              <div class="menu-footer">
+                <span class="price">R$ 20,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20a%20Porção%20Onion%20Rings%20🧅" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="menu-img">
+              <img src="https://images.unsplash.com/photo-1584608168581-ee04d8ebe399?w=400&q=80" alt="Combo Família" loading="lazy" />
+              <span class="menu-tag menu-tag--gold">Família</span>
+            </div>
+            <div class="menu-info">
+              <h3>Combo Família</h3>
+              <p>Batata grande + Onion Rings + molhos à escolha (serve 2-3)</p>
+              <div class="menu-footer">
+                <span class="price">R$ 38,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20o%20Combo%20Família%20🍟" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Bebidas -->
+      <div class="tab-content" id="tab-bebidas">
+        <div class="menu-grid menu-grid--bebidas">
+
+          <article class="menu-card menu-card--drink" data-aos="fade-up">
+            <div class="menu-drink-icon">🥤</div>
+            <div class="menu-info">
+              <h3>Refrigerante Lata</h3>
+              <p>Coca-Cola, Guaraná, Sprite, Fanta (350ml)</p>
+              <div class="menu-footer">
+                <span class="price">R$ 6,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20um%20Refrigerante%20🥤" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-card--drink" data-aos="fade-up" data-aos-delay="100">
+            <div class="menu-drink-icon">🍺</div>
+            <div class="menu-info">
+              <h3>Cerveja Lata</h3>
+              <p>Skol, Brahma, Heineken (350ml)</p>
+              <div class="menu-footer">
+                <span class="price">R$ 8,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20uma%20Cerveja%20🍺" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-card--drink" data-aos="fade-up" data-aos-delay="200">
+            <div class="menu-drink-icon">💧</div>
+            <div class="menu-info">
+              <h3>Água Mineral</h3>
+              <p>Com ou sem gás (500ml)</p>
+              <div class="menu-footer">
+                <span class="price">R$ 4,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20uma%20Água%20💧" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card menu-card--drink" data-aos="fade-up" data-aos-delay="300">
+            <div class="menu-drink-icon">🧃</div>
+            <div class="menu-info">
+              <h3>Suco Natural</h3>
+              <p>Laranja, maracujá ou limão (400ml)</p>
+              <div class="menu-footer">
+                <span class="price">R$ 9,00</span>
+                <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20pedir%20um%20Suco%20Natural%20🧃" target="_blank" class="btn-wpp">
+                  <i class="fa-brands fa-whatsapp"></i> Pedir
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== DIFERENCIAIS ===================== -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">💪 Por que o Tche?</span>
+        <h2 class="section-title">Mais do que um lanche, <span class="accent">uma experiência</span></h2>
+      </div>
+      <div class="dif-grid">
+
+        <div class="dif-card" data-aos="fade-up">
+          <div class="dif-icon">🥩</div>
+          <h3>Ingredientes de Qualidade</h3>
+          <p>Blend bovino fresco, pão macio e ingredientes selecionados para cada preparo.</p>
+        </div>
+
+        <div class="dif-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="dif-icon">🍽️</div>
+          <h3>Variedade no Cardápio</h3>
+          <p>De X-salada clássico ao Tche Burger especial — tem opção pra todo gosto e bolso.</p>
+        </div>
+
+        <div class="dif-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="dif-icon">📲</div>
+          <h3>Pedidos pelo WhatsApp</h3>
+          <p>Sem fila, sem espera. Manda a mensagem e a gente cuida de tudo com agilidade.</p>
+        </div>
+
+        <div class="dif-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="dif-icon">⚡</div>
+          <h3>Preparo Ágil</h3>
+          <p>Organização nos pedidos para garantir seu lanche chegar rápido e no ponto certo.</p>
+        </div>
+
+        <div class="dif-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="dif-icon">❤️</div>
+          <h3>Atendimento com Cuidado</h3>
+          <p>Cada pedido é tratado com atenção — aqui você não é número, é cliente de verdade.</p>
+        </div>
+
+        <div class="dif-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="dif-icon">💰</div>
+          <h3>Preço Acessível</h3>
+          <p>Lanches caprichados a partir de R$20. Sabor de qualidade sem pesar no bolso.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== AVALIAÇÕES ===================== -->
+  <section class="avaliacoes" id="avaliacoes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">💬 O que dizem sobre nós</span>
+        <h2 class="section-title">Clientes que <span class="accent">adoraram</span></h2>
+        <div class="rating-summary">
+          <div class="rating-stars">⭐⭐⭐⭐</div>
+          <div class="rating-num">3.9 <span>/5</span></div>
+          <div class="rating-label">Baseado em 56 avaliações</div>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+
+        <div class="review-card" data-aos="fade-up">
+          <div class="review-header">
+            <div class="review-avatar">M</div>
+            <div>
+              <strong>Marcos A.</strong>
+              <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p>"O X-Bacon Especial é simplesmente incrível. Bacon bem crocante, queijo derretido e aquele molho... faz tempo que não como um lanche tão gostoso por aqui!"</p>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="review-header">
+            <div class="review-avatar" style="background:#f59e0b">J</div>
+            <div>
+              <strong>Juliana F.</strong>
+              <div class="review-stars">⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p>"Gostei muito da variedade do cardápio! Tem opção pra todo gosto. O X-Frango veio bem temperado e a porção de batata estava no ponto. Voltarei com certeza."</p>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="review-header">
+            <div class="review-avatar" style="background:#10b981">R</div>
+            <div>
+              <strong>Ricardo S.</strong>
+              <div class="review-stars">⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p>"Pedi pelo WhatsApp e foi bem tranquilo. O lanche chegou organizado, bem embalado. Percebi que melhoraram bastante o atendimento. Recomendo para quem trabalha perto!"</p>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="review-header">
+            <div class="review-avatar" style="background:#8b5cf6">A</div>
+            <div>
+              <strong>Ana C.</strong>
+              <div class="review-stars">⭐⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p>"O Tche Burger é sensacional! Duplo blend, cebola caramelizada... parece lanche de restaurante caro. Preço justo e atendimento simpático. Virei cliente fiel!"</p>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="review-header">
+            <div class="review-avatar" style="background:#ef4444">L</div>
+            <div>
+              <strong>Lucas P.</strong>
+              <div class="review-stars">⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p>"Lanche muito saboroso e bem caprichado. Notei que organizaram melhor os pedidos — desta vez não tive aquela demora que ouvi falar antes. Valeu, Tche!"</p>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="review-header">
+            <div class="review-avatar" style="background:#06b6d4">P</div>
+            <div>
+              <strong>Patrícia R.</strong>
+              <div class="review-stars">⭐⭐⭐⭐</div>
+            </div>
+          </div>
+          <p>"Levei a família no fim de semana. Cada um pediu um lanche diferente e todo mundo ficou satisfeito. Preço ótimo e porção bem servida. Ótimo pra família!"</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="cta-section">
+    <div class="cta-bg-pattern"></div>
+    <div class="container cta-content">
+      <div class="cta-emoji">🍔</div>
+      <h2>Tá com fome? <br /><span>Faz seu pedido agora!</span></h2>
+      <p>Resposta rápida no WhatsApp. Lanche fresquinho do jeito que você gosta.</p>
+      <a href="https://wa.me/5541999308521?text=Oi!%20Tô%20com%20fome%20e%20quero%20fazer%20um%20pedido%20😄" target="_blank" class="btn btn-primary btn-large">
+        <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== CONTATO ===================== -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">📍 Onde estamos</span>
+        <h2 class="section-title">Venha nos <span class="accent">visitar</span></h2>
+      </div>
+      <div class="contato-grid">
+
+        <div class="contato-info">
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Endereço</strong>
+              <p>Av. Jacob Macanhan, 3748<br />Centro, Pinhais – PR</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <strong>Horário de Funcionamento</strong>
+              <p>Todos os dias<br /><span class="open-badge">🟢 Aberto até 23:00</span></p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Telefone / WhatsApp</strong>
+              <p>(41) 99930-8521</p>
+            </div>
+          </div>
+          <div class="contato-btns">
+            <a href="tel:+5541999308521" class="btn btn-outline">
+              <i class="fa-solid fa-phone"></i> Ligar agora
+            </a>
+            <a href="https://wa.me/5541999308521?text=Oi!%20Quero%20fazer%20um%20pedido%20😄" target="_blank" class="btn btn-primary">
+              <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Mapa Google Maps -->
+        <div class="mapa-wrap">
+          <iframe
+            title="Localização Tche Lanches"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3602.413835498539!2d-49.19200!3d-25.42500!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94dce3f56a5e8a4f%3A0x0!2sAv.%20Jacob%20Macanhan%2C%203748%20-%20Centro%2C%20Pinhais%20-%20PR!5e0!3m2!1spt-BR!2sbr!4v1700000000000"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">
+        <span class="logo-icon">🍔</span>
+        <span class="logo-text">Tche<span class="logo-accent">Lanches</span></span>
+      </div>
+      <p class="footer-copy">© 2024 Tche Lanches – Pinhais, PR. Todos os direitos reservados.</p>
+      <div class="footer-links">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+        <a href="https://wa.me/5541999308521" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BOTÃO FLUTUANTE WhatsApp ===================== -->
+  <a
+    href="https://wa.me/5541999308521?text=Oi!%20Vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20😄"
+    target="_blank"
+    class="fab-wpp"
+    aria-label="Abrir WhatsApp"
+    id="fabWpp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="fab-tooltip">Pedir agora!</span>
+  </a>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Voltar ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
